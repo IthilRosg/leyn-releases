@@ -1,3 +1,22 @@
-# Leyn for Windows
+# Leyn for Windows (x64)
 
-This repository hosts updates for portable Leyn on Windows x64. Use a release marked for your channel. Every release includes the corresponding source archive and notices.
+Репозиторий публикует сборки клиента Leyn и каналы обновлений.
+
+## Где что лежит
+
+| Что | Где |
+|---|---|
+| **Установщик последней версии** (MSI, один файл) | [Releases → `v0.2.0`](https://github.com/IthilRosg/leyn-releases/releases/tag/v0.2.0) |
+| Контрольные суммы и открытый сертификат издателя | вложения того же релиза (`SHA256SUMS.txt`, `Leyn-Publisher-2026.cer`) |
+| Канал обновлений Beta (служебное, не скачивать вручную) | prerelease `beta` + файл `channel.json` в ветке `beta-updates` |
+| Канал обновлений Alpha (только для старых сборок ≤ 27) | prerelease `alpha`: `channel.json`, части обновления, `Leyn-Alpha-27.*` |
+
+Каждый релиз `vX.Y.Z` содержит установщик и контрольные суммы. Служебные релизы `beta` и `alpha` — это хранилище частей для автообновления клиента; новичкам из них ничего скачивать не нужно.
+
+## Установка и обновление
+
+1. Скачайте `Leyn-<версия>-Windows-x64.msi` из последнего релиза `vX.Y.Z` и сверьте SHA256 с `SHA256SUMS.txt`.
+2. Запустите MSI: предыдущая версия заменяется, подписка и настройки сохраняются.
+3. Дальше обновление идёт из приложения: «Проверить обновления» → «Обновить».
+
+Сборки до 0.2.0 используют прежний сертификат издателя и на 0.2.0 автоматически не переходят — один раз установите MSI вручную.
