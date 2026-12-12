@@ -1,12 +1,14 @@
 # Leyn для Windows x64
 
-**[Скачать установщик MSI](https://github.com/IthilRosg/leyn-releases/releases/latest)** · [Все версии](https://github.com/IthilRosg/leyn-releases/releases)
+**[Скачать MSI или отдельный EXE](https://github.com/IthilRosg/leyn-releases/releases/latest)** · [Все версии](https://github.com/IthilRosg/leyn-releases/releases)
 
 ## Устанавливаю впервые или переустанавливаю
 
 1. Откройте [последний выпуск](https://github.com/IthilRosg/leyn-releases/releases/latest). В разделе **Assets** выберите файл `Leyn-…-Windows-x64.msi`.
-2. Сверьте SHA-256 установщика с файлом `SHA256SUMS.txt` из того же выпуска. Файл `Leyn-Publisher-2026.cer` содержит открытый сертификат для проверки подписи. Устанавливать сертификат не требуется.
+2. Сверьте SHA-256 выбранного файла с файлом `SHA256SUMS.txt` из того же выпуска. Файл `Leyn-Publisher-2026.cer` содержит открытый сертификат для проверки подписи. Устанавливать сертификат не требуется.
 3. Запустите MSI. При обновлении поверх предыдущей версии сохраняются подписка и настройки.
+
+Для запуска без MSI выберите `Leyn.exe` в том же выпуске и сохраните его в отдельную папку с правом записи. Оба варианта содержат одинаковый клиент. Для TUN может потребоваться установка службы с подтверждением Windows.
 
 Архивы **Source code** на странице выпуска содержат файлы этого репозитория. Для установки нужен MSI.
 
@@ -20,7 +22,7 @@
 
 | Назначение | Путь |
 | --- | --- |
-| Установка вручную | [Последний обычный выпуск](https://github.com/IthilRosg/leyn-releases/releases/latest) с тегом `vX.Y.Z`. В нём лежат MSI, контрольные суммы и сертификат. |
+| Установка вручную | [Последний обычный выпуск](https://github.com/IthilRosg/leyn-releases/releases/latest) с тегом `vX.Y.Z`. С версии 0.3.1 доступны MSI, отдельный EXE, контрольные суммы и сертификат. |
 | Обновление из приложения | [Ветка beta-updates](https://github.com/IthilRosg/leyn-releases/tree/beta-updates) содержит подписанный `channel.json`. Клиент сам скачивает нужные части из служебного выпуска [beta](https://github.com/IthilRosg/leyn-releases/releases/tag/beta). |
 | Старые клиенты Alpha | [Архив alpha](https://github.com/IthilRosg/leyn-releases/releases/tag/alpha) сохранён для совместимости со сборками Alpha до 27 включительно. |
 
